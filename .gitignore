@@ -1,0 +1,27 @@
+# Virtual environments
+orch/
+.venv/
+venv/
+
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+
+# IDE settings
+.idea/
+.vscode/
+
+# Local database artifacts
+db/orchestrator.db
+
+# Environment files
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
